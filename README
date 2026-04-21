@@ -1,0 +1,9 @@
+# Weather App 🌦️
+
+## Setup
+1. Get API key from OpenWeather
+2. Replace YOUR_API_KEY in script.js
+
+## Features
+- Current weather
+- Forecast graph
